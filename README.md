@@ -1,7 +1,19 @@
 # Sakura Lingua 🌸
 
-Sakura Lingua is a responsive Indonesian-language learning dashboard for beginner Spanish and French learners. It features a sakura-pink theme, smooth responsive navigation, course progress cards, daily goals, rotating vocabulary with speech playback, and interactive mini-lesson quizzes.
+Website belajar bahasa Spanyol dan Prancis berbahasa Indonesia dengan materi lengkap untuk level pemula (A1–A2).
 
-## Run locally
+## Materi yang tersedia
 
-Open `index.html` in a modern browser. No build tools or dependencies are required. Google Fonts are loaded online; system font fallbacks are included.
+- Salam, perkenalan, alfabet, dan kata ganti
+- Angka, waktu, hari, bulan, dan tanggal
+- Keluarga, tempat tinggal, dan kepemilikan
+- Makanan, minuman, restoran, dan belanja
+- Arah, transportasi, lokasi, dan perjalanan
+- Tata bahasa dasar, kata kerja, waktu lampau, dan masa depan
+- Frase percakapan dan latihan interaktif
+- Ringkasan materi yang dapat diunduh
+- Pelafalan melalui fitur audio browser
+
+## Menjalankan
+
+Buka `index.html` langsung melalui browser modern. Tidak perlu instalasi atau proses build.

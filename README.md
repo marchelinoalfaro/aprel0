@@ -1,19 +1,21 @@
-# Sakura Lingua 🌸
+# Sakura Lingua — Kursus Lengkap
 
-Website belajar bahasa Spanyol dan Prancis berbahasa Indonesia dengan materi lengkap untuk level pemula (A1–A2).
+Website bahasa Spanyol dan Prancis berbahasa Indonesia untuk pembelajar A1–B1.
 
-## Materi yang tersedia
+## Isi kursus
 
-- Salam, perkenalan, alfabet, dan kata ganti
-- Angka, waktu, hari, bulan, dan tanggal
-- Keluarga, tempat tinggal, dan kepemilikan
-- Makanan, minuman, restoran, dan belanja
-- Arah, transportasi, lokasi, dan perjalanan
-- Tata bahasa dasar, kata kerja, waktu lampau, dan masa depan
-- Frase percakapan dan latihan interaktif
-- Ringkasan materi yang dapat diunduh
-- Pelafalan melalui fitur audio browser
+- 24 unit per bahasa
+- Level A1, A2, dan B1
+- Alfabet, pelafalan, tata bahasa, kosakata, percakapan, dan latihan
+- Pencarian unit dan filter level
+- Pelafalan otomatis melalui Web Speech API
+- Penyimpanan progres unit menggunakan localStorage
+- Desain responsif bertema sakura pink
+
+## Struktur unit
+
+Setiap unit berisi tujuan pembelajaran, penjelasan tata bahasa, kata kunci, contoh kalimat, frasa percakapan, kuis, dan tugas praktik.
 
 ## Menjalankan
 
-Buka `index.html` langsung melalui browser modern. Tidak perlu instalasi atau proses build.
+Buka `index.html` langsung di browser modern. Tidak diperlukan build atau server khusus.
